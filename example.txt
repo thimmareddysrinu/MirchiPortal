@@ -1,0 +1,18 @@
+{
+    "phone_number": "+919876543222",
+    "email": "test.usersering11@example.com",
+    "full_name": "TestUser",
+    "type_of_user": "customer"
+}
+
+superuser-----
+<!-- 
+phone_number=9898989898
+mpin=1234
+-->
+farmer user
+
+{
+    "phone_number":"9876543222",
+    "mpin":"1212"
+}
